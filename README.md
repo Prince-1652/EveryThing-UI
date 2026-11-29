@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="@Resources/Images/image-1.png" alt="EveryThing-UI">
   <h1>EveryThing-UI</h1>
+  <img src="@Resources/Images/image-1.png" alt="EveryThing-UI">
   <p>
     A minimalist, Nothing OS inspired widget suite designed for Rainmeter.<br>
     Created to provide an elegant and cohesive desktop customization experience.<br>
