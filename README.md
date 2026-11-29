@@ -24,6 +24,8 @@
   - **Personalization**: Rotating Mantra widget
   - **Pets**: Animated Cat, Dog, Hamster & Robo widgets (Solid & Transparent)
   - **Weather**: Minimalist weather forecast widgets
+  - **Taskbar**: Full-width adaptive Nothing OS floating taskbar with native Windows actions (Start, Search, Quick Settings, Tray, Notifications), smart app/browser launchers (Explorer, Browser, YouTube, Terminal, WhatsApp, Settings), live Volume/Battery/Time pill, and running-app indicators
+  - **Settings**: Built-in UI (`Settings\About.ini`, `Accent.ini`, `Wallpaper.ini`, `Taskbar.ini`) to customize global accents, wallpapers, and Taskbar theme override, icon style (`Fill` / `Duotone` / `Line`), and icon color
 
 
 
@@ -48,8 +50,17 @@
 
 ## Customization
 
-- Edit `[Variables]` in `.ini` files to globally change colors, fonts, or scales
+- Use `EveryThing-UI\Settings\Accent.ini` or the leftmost Taskbar button to configure global **Accent**, **Wallpaper**, and **Taskbar** options (Dark/Light theme override, `Fill` / `Duotone` / `Line` icon styles, and icon color)
+- Edit `[Variables]` in `.ini` files to manually adjust colors, fonts, or scales
 - ⚠️ **Warning:** Resizing widgets may break their layout!
+
+## Using the Taskbar
+
+1. Load `EveryThing-UI\Taskbar\Taskbar.ini` (Dark) or `Taskbar-Light.ini` (Light) in Rainmeter Manager.
+2. In Rainmeter Manager, uncheck **Draggable** (it auto-centers and snaps to the bottom on every refresh).
+3. Hide the default Windows taskbar step by step:
+   - Open **Windows Settings** → **Personalization** → **Taskbar** → **Taskbar behaviors**.
+   - Turn on **Automatically hide the taskbar** (or use **Windhawk** to hide it completely; do **not** kill `explorer.exe`).
 
 
 ## Skins
@@ -69,6 +80,8 @@
 | **Misc** (RecycleBin, Greeting, Mantra)| 2, 2, 1 | ✔️ |
 | **Pets** (Cat, Dog, Hamster & Robo, Transparent) | 2 each | ✔️ |
 | **Weather** | 2 | ✔️ |
+| **Taskbar** (Full-width Adaptive Dock) | 1 | ✔️ |
+| **Settings** (About, Accent, Wallpaper, Taskbar) | 4 | — |
 
 ## Future Updates
 

@@ -39,7 +39,7 @@ function Update()
             local col = cell_index % 7
             local row = math.floor(cell_index / 7)
             local x = 26 + col * 23
-            local y = 65 + row * 23
+            local y = 58 + row * 21
             
             local color = futureColor
             if i < current_day then
@@ -61,7 +61,7 @@ function Update()
             local col = cell_index % 7
             local row = math.floor(cell_index / 7)
             local x = 26 + col * 23
-            local y = 65 + row * 23
+            local y = 58 + row * 21
             
             -- All numbers should be white (or black in light mode), which is pastColor
             local color = pastColor
